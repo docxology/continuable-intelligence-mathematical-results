@@ -1,0 +1,25 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "Dataset",
+  "name": "continuable-intelligence-mathematical-results",
+  "description": "Catalogue of Continuable Intelligence mathematical results with standalone Lean 4 proofs and research notes.",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "codeRepository": "https://github.com/docxology/continuable-intelligence-mathematical-results",
+  "url": "https://sotaresearch-org.web.app/catalogue.html",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SOTA PROJECT",
+      "url": "https://sotaresearch-org.web.app/"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics",
+    "mathematical proofs",
+    "research catalogue"
+  ],
+  "dateCreated": "2026-12-26"
+}

@@ -17,6 +17,15 @@ Continuable Intelligence autonomously produces mathematical proofs. The collecti
 
 [Research website](https://sotaresearch-org.web.app/catalogue.html) · [Browse the catalogue](#catalogue) · [Verify a result in Lean](#verify-a-result) · [Cite a result](#citing-a-result)
 
+## Repository standard, documentation, and verification
+
+This repository follows the [docxology public-repository standard](docs/repository-standard.md).
+
+- **Documentation:** [docs/README.md](docs/README.md) · [documentation index](docs/documentation-index.md) · [getting started](docs/guides/getting-started.md) · [verification](docs/verification.md) · [manuscript](docs/manuscript/README.md) · [API and Lean project index](docs/api/README.md)
+- **Lightweight checks:** `python3 scripts/validate_repository.py`, `python3 scripts/build_api_docs.py --check`, `python3 scripts/check_versioning.py --root .`, `python3 scripts/render_manuscript.py --root . --validate-only`, and `python3 -m unittest discover -s tests -v`. These validate catalogue structure, metadata, and documentation; they do not replace Lean proof checking.
+- **Lean verification:** each `problems/<slug>/lean/` project is built with Lean/Lake; see [Verify a result](#verify-a-result), [docs/verification.md](docs/verification.md), and the existing `.github/workflows/lean.yml` workflow.
+- **License and citation:** Apache-2.0 ([LICENSE](LICENSE)); citation metadata is in [CITATION.cff](CITATION.cff). See [Citing a result](#citing-a-result).
+
 ## Catalogue
 
 Each entry describes what the investigation established. Open any result for the original question, the proof idea and links to the guide, research note and Lean declarations.
