@@ -55,6 +55,15 @@ jobs:
             fi
           done
           if [[ -z "$base" ]]; then
+            # A fresh fork or imported mirror has no successful lean.yml run history yet.
+            # Compare against the parent commit (PR base branch tip or previous push) so
+            # changed Lake projects are still built while unchanged projects are reused.
+            base="$(git rev-parse HEAD^1 2>/dev/null || true)"
+            if [[ -n "$base" ]]; then
+              echo "No prior successful lean.yml run on $BRANCH; using comparison baseline $base"
+            fi
+          fi
+          if [[ -z "$base" ]]; then
             echo "::error::No verified ancestor found. Check the run history or explicitly request scope=all."
             exit 1
           fi
