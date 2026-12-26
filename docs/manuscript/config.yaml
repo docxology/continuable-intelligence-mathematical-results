@@ -1,0 +1,23 @@
+paper:
+  title: "Continuable Intelligence: Mathematical Results"
+  subtitle: "Catalogue structure, publication log, and Lean verification methods"
+  version: "0.1.0"
+authors:
+- name: "SOTA PROJECT"
+  website: "https://sotaresearch-org.web.app/"
+keywords:
+- Lean 4
+- formal verification
+- mathematical proofs
+- mathematical catalogue
+- Mathlib
+publication:
+  journal: "Public project manuscript"
+  visibility: public
+files:
+- 00_abstract.md
+- 01_catalogue_structure.md
+- 02_lean_verification.md
+- 03_repository_checks.md
+- 04_limitations.md
+- 99_references.md

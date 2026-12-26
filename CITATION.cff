@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or its Lean formalizations, please cite it using the metadata below."
+title: "Continuable Intelligence: Mathematical Results"
+type: dataset
+authors:
+  - name: "SOTA PROJECT"
+    website: "https://sotaresearch-org.web.app/"
+repository-code: "https://github.com/docxology/continuable-intelligence-mathematical-results"
+url: "https://sotaresearch-org.web.app/catalogue.html"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-26"
+keywords:
+  - Lean 4
+  - formal verification
+  - mathematics
+  - mathematical proofs
+  - research catalogue
+abstract: "A catalogue of Continuable Intelligence mathematical results, each with a guide, a research note, and one or more standalone Lean 4 proof projects."

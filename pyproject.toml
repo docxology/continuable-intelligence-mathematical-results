@@ -1,0 +1,8 @@
+[project]
+name = "continuable-intelligence-mathematical-results"
+version = "0.1.0"
+description = "Catalogue of Continuable Intelligence mathematical results with standalone Lean 4 proofs and research notes."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
