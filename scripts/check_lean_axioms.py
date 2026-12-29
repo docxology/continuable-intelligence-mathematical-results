@@ -226,7 +226,13 @@ def check(project, expected, replay=None):
     if replay:
         replay_module(project, replay)
     transcript = '\n'.join(rows) + '\n'
-    print(transcript, end='')
+    if len(rows) <= 1000:
+        print(transcript, end='')
+    else:
+        print('AXIOM-TRANSCRIPT ' + json.dumps({
+            'project': project.as_posix(), 'declarations': len(rows),
+            'bytes': len(transcript), 'sha256': digest(transcript.encode()),
+        }, sort_keys=True), flush=True)
     print('AXIOM-RECEIPT ' + json.dumps({
         'project': project.as_posix(), 'input_sha256': key, 'lean': version,
         'commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
